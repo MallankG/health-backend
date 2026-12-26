@@ -1,7 +1,6 @@
 // authController.js - Handles registration and login
 const User = require('../models/User');
 const jwt = require('jsonwebtoken');
-const bcrypt = require('bcryptjs');
 const crypto = require('crypto');
 require('dotenv').config();
 

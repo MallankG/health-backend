@@ -1,5 +1,4 @@
 // HealthLog controller: CRUD for sleep and exercise logs
-const mongoose = require('mongoose');
 const HealthLog = require('../models/HealthLog');
 
 // Add a health log entry

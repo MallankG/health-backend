@@ -1,5 +1,4 @@
 // Vital controller: CRUD for vital readings
-const mongoose = require('mongoose');
 const Vital = require('../models/Vital');
 
 // Add a vital reading

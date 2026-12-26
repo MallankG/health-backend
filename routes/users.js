@@ -3,7 +3,6 @@ const router = express.Router();
 const appointmentsController = require('../controllers/appointmentsController');
 const vitalsController = require('../controllers/vitalsController');
 const usersController = require('../controllers/usersController');
-const User = require('../models/User');
 
 // Book appointment
 router.post('/book', appointmentsController.bookAppointment);
