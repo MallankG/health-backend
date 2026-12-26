@@ -1,7 +1,6 @@
 const Report = require('../models/Report');
 const multer = require('multer');
 const path = require('path');
-const mongoose = require('mongoose');
 
 // Multer storage config
 const storage = multer.diskStorage({

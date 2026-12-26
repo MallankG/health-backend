@@ -1,5 +1,4 @@
 // Appointment controller: CRUD for appointments
-const mongoose = require('mongoose');
 const Appointment = require('../models/Appointment');
 
 // Book a new appointment
